@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altın Takip Sistemi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <a href="/rapor" class="report-link">İşlem Geçmişi Raporu &rarr;</a>
+        <h1>Altın Transfer İşlemi</h1>
+        <div class="transfer-form">
+            <div class="form-group">
+                <label for="kaynak-bolge">Kaynak Bölge</label>
+                <select id="kaynak-bolge"></select>
+            </div>
+            <div class="form-group">
+                <label for="hedef-bolge">Hedef Bölge</label>
+                <select id="hedef-bolge"></select>
+            </div>
+            <div class="form-group">
+                <label for="ayar">Ayar</label>
+                <select id="ayar"></select>
+            </div>
+            <div class="form-group">
+                <label for="gram">Gram</label>
+                <input type="number" id="gram" placeholder="Gramaj girin...">
+            </div>
+            <button id="transfer-button">Transfer Yap</button>
+        </div>
+        <hr>
+        <h1>Stok Durumu</h1>
+        <div id="stok-durumu">
+            <!-- Stok durumu buraya dinamik olarak yüklenecek -->
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İşlem Geçmişi Raporu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>İşlem Geçmişi Raporu</h1>
+        <a href="/" class="back-link"> &larr; Ana Sayfaya Dön</a>
+        <table id="gecmis-tablosu">
+            <thead>
+                <tr>
+                    <th>Tarih</th>
+                    <th>Kaynak Bölge</th>
+                    <th>Hedef Bölge</th>
+                    <th>Ayar</th>
+                    <th>Gram</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- İşlem geçmişi buraya dinamik olarak yüklenecek -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="{{ url_for('static', filename='rapor.js') }}"></script>
+</body>
+</html>
+<style>
+    .back-link {
+        display: inline-block;
+        margin-bottom: 20px;
+        text-decoration: none;
+        color: #007bff;
+    }
+    .back-link:hover {
+        text-decoration: underline;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    th, td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+    th {
+        background-color: #f2f2f2;
+    }
+</style>
